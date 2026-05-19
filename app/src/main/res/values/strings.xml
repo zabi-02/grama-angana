@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Grama-Angana</string>
+    <string name="login_title">Welcome to Grama-Angana</string>
+    <string name="user_login">User Login</string>
+    <string name="admin_login">Admin Login</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login_btn">Login</string>
+    <string name="logout">Logout</string>
+
+    <string name="title_home">Home</string>
+    <string name="title_booking">Booking</string>
+    <string name="title_donate">Donate</string>
+    <string name="title_about">About</string>
+    <string name="title_admin_panel">Admin Panel</string>
+    
+    <string name="welcome_message">Welcome to Grama-Angana Hall Management</string>
+    <string name="hall_details">Our community hall is available for various events including weddings, seminars, and local gatherings. We provide modern amenities and a spacious environment.</string>
+    
+    <string name="about_details">Admin Name: md zabee\nPhone: 8050449539\nEmail: mdzabi8050@gmail.com\nAddress: Grama-Angana Hall, Village Road, Rural District.</string>
+</resources>

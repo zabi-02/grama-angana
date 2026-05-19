@@ -1,0 +1,12 @@
+{
+  "name": "grama-angana-android",
+  "version": "1.0.0",
+  "description": "Native Android Project for Grama-Angana Hall Management",
+  "scripts": {
+    "dev": "echo 'This is a Native Android Project. Please download the files from the settings menu and open in Android Studio.' && sleep infinity",
+    "build": "echo 'Native Android build context - files are ready for Android Studio.'",
+    "lint": "echo 'No linting for Android in this environment.'"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

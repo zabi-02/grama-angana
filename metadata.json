@@ -1,0 +1,8 @@
+{
+  "name": "Grama-Angana",
+  "description": "A comprehensive native Android application for village hall management, including booking systems and donation tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
